@@ -1,0 +1,6 @@
+{
+  "name": "FuturePath – Find Your Future",
+  "description": "Educational guidance, post-Class 10 stream selection quiz, career roadmaps, and verified Delhi NCR college finder for Indian students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
